@@ -10,7 +10,7 @@ LINES = ["Sorry boss — my 6 a.m. alarm went off, I negotiated 'five more minut
 
 
 def entry_text() -> str:
-    return "\n".join(LINES)
+    return chr(10).join(LINES)
 
 
 def main() -> None:
