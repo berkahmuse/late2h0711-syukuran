@@ -1,0 +1,19 @@
+"""Writes the single judged text for this make.fun entry."""
+
+import pathlib
+
+LINES = ["Sorry boss — my 6 a.m. alarm went off, I negotiated 'five more minutes,' and somehow signed a two-hour treaty. Coffee's on me."]
+
+
+def entry_text() -> str:
+    return "\n".join(LINES)
+
+
+def main() -> None:
+    target = pathlib.Path("/output") / "entry.txt"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_bytes((entry_text() + "\n").encode("utf-8"))
+
+
+if __name__ == "__main__":
+    main()
