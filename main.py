@@ -1,4 +1,8 @@
-"""Writes the single judged text for this make.fun entry."""
+"""Writes the single judged text for this make.fun entry: the two-hour treaty.
+
+127 chars, 23 words (gate 180 chars). Deterministic: every run writes
+the same bytes to /output/entry.txt.
+"""
 
 import pathlib
 
