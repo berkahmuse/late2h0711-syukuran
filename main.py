@@ -1,7 +1,4 @@
-"""Writes the single judged text for this make.fun entry: the two-hour treaty.
-
-Deterministic: every run writes the same bytes to /output/entry.txt.
-"""
+"""Writes the single judged text for this make.fun entry."""
 
 import pathlib
 
